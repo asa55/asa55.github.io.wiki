@@ -24,3 +24,4 @@ Steps:
 - `npm create vite@latest vite-react-app --template react-ts`
   - Selected React, TypeScript + SWC (Speedy Web Compiler, 20x faster than Babel allegedly)
 - Created CODEOWNERS file, .github folder (readme inside), LICENSE file
+- Added branch protection rules requiring PRs into main (mainly to enforce I follow the workflow my pipelines will expect)
