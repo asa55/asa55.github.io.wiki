@@ -17,3 +17,9 @@ That said, while not a whole lot of what I'm going to impose on myself is comple
 - [ ] For unit tests, consider vitest
 - [ ] Use an E2E testing framework (Playwright)
 - [ ] Enable local development in a containerized environment
+
+Don't forget:
+- [ ] LICENSE file
+- [ ] CODEOWNERS file
+- [ ] .github folder (readme here)
+- [ ] .gitignore file(s)
