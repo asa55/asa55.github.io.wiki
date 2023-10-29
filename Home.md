@@ -9,11 +9,11 @@ That said, while not a whole lot of what I'm going to impose on myself is comple
 - [ ] Use Dependabot
 - [ ] Use GitHub Secrets
 - [ ] Use GitHub Actions for a fully automated CI/CD pipeline (CI on branch commit, Continuous Delivery on merge to main, Continuous Deployment on release)
-- [ ] Use branch protection rules to prevent commits directly to main
-- [ ] Use a frontend framework (React)
-- [ ] Use NPM scripts as task runner
-- [ ] Don't use Babel for transpiling, just use Typescript for access to advanced JS features
-- [ ] Use Vite (or esbuild) for module bundling
+- [x] Use branch protection rules to prevent commits directly to main
+- [x] Use a frontend framework (React)
+- [x] Use NPM scripts as task runner
+- [x] Don't use Babel for transpiling, just use Typescript for access to advanced JS features
+- [x] Use Vite (or esbuild) for module bundling
 - [ ] For unit tests, consider vitest
 - [ ] Use an E2E testing framework (Playwright)
 - [ ] Enable local development in a containerized environment
@@ -23,5 +23,6 @@ Steps:
 - Deleted all files, committed to new local branch
 - `npm create vite@latest vite-react-app --template react-ts`
   - Selected React, TypeScript + SWC (Speedy Web Compiler, 20x faster than Babel allegedly)
+- cd into vite-react-app and run `npm install` && `npm run dev` to verify the template is working
 - Created CODEOWNERS file, .github folder (readme inside), LICENSE file
 - Added branch protection rules requiring PRs into main (mainly to enforce I follow the workflow my pipelines will expect)
