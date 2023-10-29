@@ -23,3 +23,9 @@ Don't forget:
 - [ ] CODEOWNERS file
 - [ ] .github folder (readme here)
 - [ ] .gitignore file(s)
+
+Steps:
+- Cloned repo locally
+- Deleted all files, committed to new local branch
+- `npm create vite@latest vite-react-app --template react-ts`
+  - Selected React, TypeScript + SWC (Speedy Web Compiler, 20x faster than Babel allegedly)
