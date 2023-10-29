@@ -4,18 +4,18 @@ In the past I've used GH's Jekyll static site gen, especially with the `just-the
 
 That said, while not a whole lot of what I'm going to impose on myself is completely necessary for what I'm trying to accomplish in this specific codebase, it's what I desire. Here are things I intend to accomplish:
 
-- [ ] Use GitHub CodeSpaces
-- [ ] Use GitHub Advanced Security
-- [ ] Use Dependabot
-- [ ] Use GitHub Secrets
-- [ ] Use GitHub Actions for a fully automated CI/CD pipeline (CI on branch commit, Continuous Delivery on merge to main, Continuous Deployment on release)
+- [x] Use Dependabot
 - [x] Use branch protection rules to prevent commits directly to main
 - [x] Use a frontend framework (React)
 - [x] Use NPM scripts as task runner
 - [x] Don't use Babel for transpiling, just use Typescript for access to advanced JS features
 - [x] Use Vite (or esbuild) for module bundling
+- [x] Use GitHub Actions for a fully automated CI/CD pipeline (CI on branch commit, Continuous Delivery on merge to main, Continuous Deployment on release)
 - [ ] For unit tests, consider vitest
 - [ ] Use an E2E testing framework (Playwright)
+- [ ] Use GitHub CodeSpaces
+- [ ] Use GitHub Advanced Security
+- [ ] Use GitHub Secrets
 - [ ] Enable local development in a containerized environment
 
 Steps:
