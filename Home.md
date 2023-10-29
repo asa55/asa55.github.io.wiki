@@ -18,14 +18,9 @@ That said, while not a whole lot of what I'm going to impose on myself is comple
 - [ ] Use an E2E testing framework (Playwright)
 - [ ] Enable local development in a containerized environment
 
-Don't forget:
-- [ ] LICENSE file
-- [ ] CODEOWNERS file
-- [ ] .github folder (readme here)
-- [ ] .gitignore file(s)
-
 Steps:
 - Cloned repo locally
 - Deleted all files, committed to new local branch
 - `npm create vite@latest vite-react-app --template react-ts`
   - Selected React, TypeScript + SWC (Speedy Web Compiler, 20x faster than Babel allegedly)
+- Created CODEOWNERS file, .github folder (readme inside), LICENSE file
