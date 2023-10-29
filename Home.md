@@ -11,7 +11,7 @@ That said, while not a whole lot of what I'm going to impose on myself is comple
 - [x] Don't use Babel for transpiling, just use Typescript for access to advanced JS features
 - [x] Use Vite (or esbuild) for module bundling
 - [x] Use GitHub Actions for a fully automated CI/CD pipeline (CI on branch commit, Continuous Delivery on merge to main, Continuous Deployment on release)
-- [ ] For unit tests, consider vitest
+- [x] For unit tests, use vitest
 - [ ] Use an E2E testing framework (Playwright)
 - [ ] Use GitHub CodeSpaces
 - [ ] Use GitHub Advanced Security
