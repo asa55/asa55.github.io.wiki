@@ -1,0 +1,19 @@
+Refreshing my asa55.github.io personal site.
+
+In the past I've used GH's Jekyll static site gen, especially with the `just-the-docs` theme, which is awesome and a timesaver. I've also built sites the hard and archaic way with vanilla HTML/CSS/JS. It gets the job done and isn't as bad as it sounds for small personal projects. I found that maxing out the performance in all categories as measured by Lighthouse was straightforward. PWA compatibility (and tested) page load, a11y, it was great. For the scale I'm working this on and what I'm trying to accomplish, honestly I'd recommend this approach for folks to try. Of course when you want to start adding advanced features especially server-side, it makes no sense to try and roll your own custom solutions. Very bright people poured themselves into making advanced features well-architected and available. Now the scope of what I'm trying to accomplish has not changed, but I've been in enterprise IT as a DevOps engineer long enough to embrace the utility of this whole-heartedly.
+
+That said, while not a whole lot of what I'm going to impose on myself is completely necessary for what I'm trying to accomplish in this specific codebase, it's what I desire. Here are things I intend to accomplish:
+
+- [ ] Use GitHub CodeSpaces
+- [ ] Use GitHub Advanced Security
+- [ ] Use Dependabot
+- [ ] Use GitHub Secrets
+- [ ] Use GitHub Actions for a fully automated CI/CD pipeline (CI on branch commit, Continuous Delivery on merge to main, Continuous Deployment on release)
+- [ ] Use branch protection rules to prevent commits directly to main
+- [ ] Use a frontend framework (React)
+- [ ] Use NPM scripts as task runner
+- [ ] Don't use Babel for transpiling, just use Typescript for access to advanced JS features
+- [ ] Use Vite (or esbuild) for module bundling
+- [ ] For unit tests, consider vitest
+- [ ] Use an E2E testing framework (Playwright)
+- [ ] Enable local development in a containerized environment
