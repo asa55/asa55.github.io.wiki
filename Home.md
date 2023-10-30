@@ -12,11 +12,12 @@ That said, while not a whole lot of what I'm going to impose on myself is comple
 - [x] Use Vite (or esbuild) for module bundling
 - [x] Use GitHub Actions for a fully automated CI/CD pipeline (CI on branch commit, Continuous Delivery on merge to main, Continuous Deployment on release)
 - [x] For unit tests, use vitest
-- [ ] Use an E2E testing framework (Playwright)
-- [ ] Use GitHub CodeSpaces
+- [x] Use an E2E testing framework (Playwright)
+- [ ] ~Use GitHub CodeSpaces~
 - [ ] Use GitHub Advanced Security
 - [ ] Use GitHub Secrets
-- [ ] Enable local development in a containerized environment
+- [ ] ~Enable local development in a containerized environment~
+- [ ] Setup CD properly
 
 Steps:
 - Cloned repo locally
