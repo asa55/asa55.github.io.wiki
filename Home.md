@@ -17,7 +17,7 @@ That said, while not a whole lot of what I'm going to impose on myself is comple
 - [ ] Use GitHub Advanced Security
 - [ ] Use GitHub Secrets
 - [ ] ~Enable local development in a containerized environment~
-- [ ] Setup CD properly
+- [ ] Setup CD properly (maybe a long-running branch that commits release artifact to docs folder, this keeps main as the source of truth without automated changes to source on main)
 
 Steps:
 - Cloned repo locally
