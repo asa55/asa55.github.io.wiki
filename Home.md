@@ -8,6 +8,7 @@ Here are some things I intend to accomplish:
 - [x] Leverage task runners by using NPM scripts
 - [x] Leverage advanced JS features by using Typescript
 - [x] Leverage module bundlers by using Vite
+- [x] Use rpm run dev (just `vite`) for local developmemt with hot reload
 - [x] Automate CI/CD by using GitHub Actions
 - [x] Unit test by using vitest
 - [x] E2E test by using Playwright
@@ -15,7 +16,6 @@ Here are some things I intend to accomplish:
 - [x] Ensure 0 vulnerabilities by enabling CodeQL code scanning
 - [ ] ~Use GitHub CodeSpaces~
 - [ ] ~Enable local development in a containerized environment~
-- [ ] Figure out local frontend dev environment with hot reload
 
 Steps:
 - Cloned repo locally
