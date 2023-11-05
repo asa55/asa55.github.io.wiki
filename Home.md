@@ -13,9 +13,9 @@ That said, while not a whole lot of what I'm going to impose on myself is comple
 - [x] Use GitHub Actions for a fully automated CI/CD pipeline (CI on branch commit, Continuous Delivery on merge to main, Continuous Deployment on release)
 - [x] For unit tests, use vitest
 - [x] Use an E2E testing framework (Playwright)
+- [x] Use GitHub Secrets (PAT is needed for "delivery" phase. Delivers on main, on release, deploy to new branch, then manually set pages to point to new branch. Or can I make this point automatically, and rollback would be point to last release branch manually?)
 - [ ] ~Use GitHub CodeSpaces~
 - [ ] Use GitHub Advanced Security
-- [ ] Use GitHub Secrets
 - [ ] ~Enable local development in a containerized environment~
 - [ ] Setup CD properly (maybe a long-running branch that commits release artifact to docs folder, this keeps main as the source of truth without automated changes to source on main)
 
