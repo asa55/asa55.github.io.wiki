@@ -15,6 +15,7 @@ Here are some things I intend to accomplish:
 - [x] Ensure 0 vulnerabilities by enabling CodeQL code scanning
 - [ ] ~Use GitHub CodeSpaces~
 - [ ] ~Enable local development in a containerized environment~
+- [ ] Figure out local frontend dev environment with hot reload
 
 Steps:
 - Cloned repo locally
