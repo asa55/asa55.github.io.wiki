@@ -12,8 +12,8 @@ Here are some things I intend to accomplish:
 - [x] Unit test by using vitest
 - [x] E2E test by using Playwright
 - [x] Protect repository secrets by using GitHub Secrets
+- [x] Ensure 0 vulnerabilities by enabling CodeQL code scanning
 - [ ] ~Use GitHub CodeSpaces~
-- [ ] Use GitHub Advanced Security
 - [ ] ~Enable local development in a containerized environment~
 
 Steps:
