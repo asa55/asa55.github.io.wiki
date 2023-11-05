@@ -22,6 +22,6 @@ Steps:
 - Deleted all files, committed to new local branch
 - `npm create vite@latest vite-react-app --template react-ts`
   - Selected React, TypeScript + SWC (Speedy Web Compiler, 20x faster than Babel allegedly)
-- cd into vite-react-app and run `npm install` && `npm run dev` to verify the template is working
+- run `npm install` && `npm run dev` to verify the template is working
 - Created CODEOWNERS file, .github folder (readme inside), LICENSE file
 - Added branch protection rules requiring PRs into main (mainly to enforce I follow the workflow my pipelines will expect)
