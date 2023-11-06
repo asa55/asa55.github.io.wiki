@@ -14,6 +14,7 @@ Here are some things I intend to accomplish:
 - [x] E2E test by using Playwright
 - [x] Protect repository secrets by using GitHub Secrets
 - [x] Ensure 0 vulnerabilities by enabling CodeQL code scanning
+- [x] Leverage CSS Framework by using Bulma
 - [ ] ~Use GitHub CodeSpaces~
 - [ ] ~Enable local development in a containerized environment~
 
